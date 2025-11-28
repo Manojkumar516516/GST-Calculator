@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>GST Calculator</title>
+</head>
+<body>
+
+<div class="container">
+  <h2>GST Calculator</h2>
+
+  <label>Amount</label>
+  <input type="number" id="amount">
+
+  <label>GST %</label>
+  <input type="number" id="gst" value="18">
+
+  <label>Tax Type</label>
+  <select id="type">
+    <option value="exclusive">Exclusive</option>
+    <option value="inclusive">Inclusive</option>
+  </select>
+
+  <button onclick="calcGST()">Calculate</button>
+
+  <div class="result">
+    <p>Actual Amount: <span id="act">–</span></p>
+    <p>GST Amount: <span id="gstAmt">–</span></p>
+    <p>Total Amount: <span id="total">–</span></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
